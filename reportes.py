@@ -78,3 +78,15 @@ def asientos_disponibles(pasajes:list,ciudades:list,id_viaje:int,capacidad:int,i
         if asiento_disponible(pasajes, ciudades, id_viaje,asiento, id_origen, id_destino) == True:
             disponibles.append(asiento)
     return disponibles
+
+def asientos_ocupados(pasajes:list, ciudades:list,id_viaje:int, capacidad:int,id_origen:int, id_destino:int) -> list:
+
+    ocupados = []
+
+    disponibles = asientos_disponibles(pasajes, ciudades,id_viaje, capacidad,id_origen, id_destino)
+
+    for asiento in range(1, capacidad + 1):
+        if asiento not in disponibles:
+            ocupados.append(asiento)
+
+    return ocupados

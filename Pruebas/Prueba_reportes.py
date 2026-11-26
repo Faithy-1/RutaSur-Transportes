@@ -1,4 +1,4 @@
-from reportes import consultar_pasajes , calcular_recaudacion , generar_nomina , ordenar_nomina , asientos_disponibles
+from reportes import consultar_pasajes , calcular_recaudacion , generar_nomina , ordenar_nomina , asientos_disponibles , asientos_ocupados
 
 pasajes = [
     {"id_pasaje": 1, "id_viaje": 1, "asiento": 5,
@@ -135,3 +135,20 @@ print(asientos_disponibles(pasajes_nomina, ciudades, 2, 10, 6, 1))
 
 print("\nLista de pasajes vacia:")
 print(asientos_disponibles([], ciudades, 1, 10, 1, 6))
+
+print("\nPRUEBAS DE ASIENTOS OCUPADOS:")
+
+print("\nConcepcion a Santiago:")
+print(asientos_ocupados(pasajes_nomina, ciudades, 1, 10, 1, 6))
+
+print("\nConcepcion a Chillan:")
+print(asientos_ocupados(pasajes_nomina, ciudades, 1, 10, 1, 2))
+
+print("\nTalca a Santiago:")
+print(asientos_ocupados(pasajes_nomina, ciudades, 1, 10, 4, 6))
+
+print("\nViaje sin pasajes:")
+print(asientos_ocupados(pasajes_nomina, ciudades, 2, 10, 6, 1))
+
+print("\nLista de pasajes vacia:")
+print(asientos_ocupados([], ciudades, 1, 10, 1, 6))
