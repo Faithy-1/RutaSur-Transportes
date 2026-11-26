@@ -1,20 +1,31 @@
-from algoritmos import busqueda_secuencial
 
-buses = [
-    {"id_bus": 1, "patente": "ABCD12", "capacidad": 40},
-    {"id_bus": 2, "patente": "EFGH34", "capacidad": 45},
-    {"id_bus": 3, "patente": "IJKL56", "capacidad": 50}
+from algoritmos import bubble_sort
+
+pasajeros = [
+    {"asiento": 12, "apellido_paterno": "Perez",
+     "apellido_materno": "Soto", "nombres": "Juan"},
+
+    {"asiento": 5, "apellido_paterno": "Perez",
+     "apellido_materno": "Gonzalez", "nombres": "Pedro"},
+
+    {"asiento": 8, "apellido_paterno": "Perez",
+     "apellido_materno": "Gonzalez", "nombres": "Ana"},
+
+    {"asiento": 3, "apellido_paterno": "Contreras",
+     "apellido_materno": "Silva", "nombres": "Luis"}
 ]
 
-try:
-    resultado = busqueda_secuencial(buses, "id_bus", 2)
-    print(resultado)
+ordenados = bubble_sort(pasajeros, "asiento")
+ordenados = bubble_sort(ordenados, "nombres")
+ordenados = bubble_sort(ordenados, "apellido_materno")
+ordenados = bubble_sort(ordenados, "apellido_paterno")
 
-    resultado = busqueda_secuencial(buses, "patente", "IJKL56")
-    print(resultado)
+print("\nPRUEBA DE DESEMPATES:")
 
-    resultado = busqueda_secuencial(buses, "id_bus", 10)
-    print(resultado)
+for pasajero in ordenados:
+    print(pasajero)
 
-except ValueError as error:
-    print(error)
+print("\nLISTA ORIGINAL:")
+
+for pasajero in pasajeros:
+    print(pasajero)
