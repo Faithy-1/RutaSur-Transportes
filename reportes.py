@@ -19,8 +19,7 @@ def calcular_recaudacion(pasajes:list,id_viaje:int) -> int:
 
     return total
 
-def generar_nomina(pasajes:list,clientes:list,ciudades:list,id_viaje: int) -> list:
-
+def generar_nomina(pasajes:list, clientes:list,ciudades:list, id_viaje:int) -> list:
     nomina = []
 
     pasajes_vigentes = consultar_pasajes(pasajes, id_viaje, "VIGENTE")
@@ -32,15 +31,15 @@ def generar_nomina(pasajes:list,clientes:list,ciudades:list,id_viaje: int) -> li
         ciudad_destino = busqueda_secuencial(ciudades, "id_ciudad", pasaje["id_destino"])
 
         nomina.append({
-    "id_pasaje": pasaje["id_pasaje"],
-    "asiento": pasaje["asiento"],
-    "apellido_paterno": cliente_info["apellido_paterno"],
-    "apellido_materno": cliente_info["apellido_materno"],
-    "nombres": cliente_info["nombres"],
-    "embarque": ciudad_origen["nombre"],
-    "destino": ciudad_destino["nombre"],
-    "posicion_embarque": ciudad_origen["posicion"]
-})
+            "id_pasaje": pasaje["id_pasaje"],
+            "asiento": pasaje["asiento"],
+            "apellido_paterno": cliente_info["apellido_paterno"],
+            "apellido_materno": cliente_info["apellido_materno"],
+            "nombres": cliente_info["nombres"],
+            "embarque": ciudad_origen["nombre"],
+            "destino": ciudad_destino["nombre"],
+            "posicion_embarque": ciudad_origen["posicion"]
+        })
 
     return nomina
 
