@@ -1,6 +1,6 @@
 from algoritmos import busqueda_secuencial
 
-def buscar_pasaje(pasajes: list, id_pasaje: int) -> dict:
+def buscar_pasaje(pasajes:list, id_pasaje:int) -> dict:
     resultado = busqueda_secuencial(pasajes,"id_pasaje", id_pasaje)
     return resultado
 
@@ -36,7 +36,7 @@ def tramos_superpuestos(origen1:int, destino1:int, origen2:int, destino2:int) ->
         return True
     return False
 
-def asiento_disponible(pasajes: list, ciudades: list,id_viaje: int, asiento: int,id_origen: int, id_destino: int) -> bool:
+def asiento_disponible(pasajes:list, ciudades:list,id_viaje:int, asiento:int,id_origen:int, id_destino:int) -> bool:
     ciudad_origen = busqueda_secuencial(ciudades, "id_ciudad", id_origen)
     ciudad_destino = busqueda_secuencial(ciudades, "id_ciudad", id_destino)
 
@@ -57,8 +57,7 @@ def asiento_disponible(pasajes: list, ciudades: list,id_viaje: int, asiento: int
                 return False
     return True
 
-def registrar_pasaje(pasajes: list, clientes: list, viajes: list,
-                     buses: list, ciudades: list, pasaje: dict) -> dict:
+def registrar_pasaje(pasajes:list, clientes:list, viajes:list,buses:list, ciudades:list, pasaje:dict) -> dict:
 
     # Validar que el ID sea mayor a 0
     if pasaje["id_pasaje"] <= 0:
@@ -70,7 +69,7 @@ def registrar_pasaje(pasajes: list, clientes: list, viajes: list,
             raise ValueError("El ID del pasaje ya existe")
 
     # Validar existencia del cliente
-    cliente = busqueda_secuencial(clientes, "id_cliente", pasaje["id_cliente"])
+    busqueda_secuencial(clientes, "id_cliente", pasaje["id_cliente"])
 
     # Validar existencia del viaje
     viaje = busqueda_secuencial(viajes, "id_viaje", pasaje["id_viaje"])
@@ -124,7 +123,7 @@ def registrar_pasaje(pasajes: list, clientes: list, viajes: list,
 
     return nuevo_pasaje
 
-def anular_pasaje(pasajes: list, id_pasaje: int) -> dict:
+def anular_pasaje(pasajes:list, id_pasaje:int) -> dict:
 
     # Buscar el pasaje
     pasaje = buscar_pasaje(pasajes, id_pasaje)
