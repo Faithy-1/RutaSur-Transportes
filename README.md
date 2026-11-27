@@ -4,9 +4,9 @@ Sistema de gestión de pasajes interurbanos entre Concepción y Santiago, desarr
 
 ## Integrantes
 
-- Eduardo [Apellido].
-- Ricardo [Apellido].
-- [Nombre del tercer integrante].
+- Eduardo Hernandez.
+- Ricardo Lopez.
+- Matias Contreras.
 
 ## Requisitos
 
