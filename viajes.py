@@ -16,7 +16,7 @@ def registrar_viaje(viajes:list, buses:list,viaje:dict)->dict:
     bus = busqueda_secuencial(buses, "id_bus", viaje["id_bus"])
 
     # Validar disponibilidad del bus
-    if bus["estado"] != "DISPONIBLE":
+    if bus["estado"].upper() != "DISPONIBLE":
         raise ValueError("El bus no está disponible")
 
     # Validar fecha
