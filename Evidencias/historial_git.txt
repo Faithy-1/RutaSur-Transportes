@@ -1,0 +1,33 @@
+﻿* bc794b4 (HEAD -> main, origin/main, origin/HEAD) Completar documentacion final del proyecto
+* 26d3673 Agregar registros de ejemplo para la evaluacion del sistema
+* cb21c6a Completar integracion del menu principal y modulos del sistema
+*   46420bd Integrar gestion de buses y aportes de Matias
+|\  
+| * 2d0fcd2 (origin/Matias/buses) Integrar menu de gestion de buses en main.py
+| * 1425188 Implementé modulo buses.py con validacion de patente y capacidad
+* | 72ba2b7 Inicializar archivos CSV y corregir modulos de archivos clientes y pasajes
+* | 95f6a20 Integrar ciudades viajes y menu principal
+|\| 
+* |   ebd3c12 Integrar algoritmos pasajes y reportes
+|\ \  
+| * | aa1017e (origin/Eduardo/pasajes-reportes, Eduardo/pasajes-reportes) Completar pruebas de venta reutilizacion y anulacion de pasajes
+| * | 7eb41cb Documentar proyecto y justificar algoritmos
+| * | 2360650 Mejorar legibilidad del modulo de reportes
+| * | d357b9b Validar registro de pasajes mediante 12 pruebas
+| | | * 5e737e0 (refs/stash) On Ricardo/Ciudades-Viajes-Menu: Pruebas finales de pasajes y README
+| | |/| 
+| | | * be702c9 index on Ricardo/Ciudades-Viajes-Menu: 4f71a82 Implementar y probar gestion de ciudades viajes y tarifas
+| | |/  
+| | * 4f71a82 (origin/Ricardo/Ciudades-Viajes-Menu, Ricardo/Ciudades-Viajes-Menu) Implementar y probar gestion de ciudades viajes y tarifas
+| | * 680ea4f Avance de menu y archivo de clientes
+| | * 0b72b2d Guardar avances de main y clases
+| |/  
+| * 07b732c Completar reporte de ocupacion de asientos
+| * dfaea5c Implemente los reportes de pasajeros, recaudacion y disponibilidad
+| * e50baf7 Implemente la gestion de los pasajes y tambien las pruebas
+| * 28330d9 Completar Bubble Sort y pruebas de algoritmos
+| * 7763e01 Implementar y probar busqueda secuencial
+|/  
+* aa205f9 Estandarizar nombres y agregar dependencias
+* 341c7b9 Crear estructura inicial del proyecto RutaSur
+* 5cb8ea5 Initial commit
