@@ -1,4 +1,5 @@
 from algoritmos import busqueda_secuencial
+from viajes import calcular_tarifa
 
 def buscar_pasaje(pasajes:list, id_pasaje:int) -> dict:
     resultado = busqueda_secuencial(pasajes,"id_pasaje", id_pasaje)
@@ -105,7 +106,6 @@ def registrar_pasaje(pasajes:list, clientes:list, viajes:list,buses:list, ciudad
                           pasaje["id_destino"]) == False:
         raise ValueError("El asiento no está disponible para este tramo")
 
-    from viajes import calcular_tarifa
     # Calcular valor del pasaje
     valor = calcular_tarifa(viaje["tarifa_base"], origen, destino)
 
