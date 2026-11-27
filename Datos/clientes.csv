@@ -1,3 +1,6 @@
 id_cliente,rut,nombres,apellido_paterno,apellido_materno,contacto
-1,20.949.774-3,r l,l,v,985662284
-2,11111111-1,xoxo,perez,toro,999999999999
+1,12345678-5,Juan,Perez,Gonzalez,900000001
+2,11111111-1,Ana,Contreras,Silva,900000002
+3,22222222-2,Pedro,Gonzalez,Soto,900000003
+4,33333333-3,Maria,Muñoz,Rojas,900000004
+5,44444444-4,Diego,Torres,Fuentes,900000005
